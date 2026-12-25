@@ -4,7 +4,7 @@
 
 **Notions fondamentales de programmation statistique et d'économie appliquée.**
 
-[Introduction](Introduction.R) · [Types de données](types%20de%20données.R) · [Portfolio](https://frederic-asiani.github.io/index.html) · [Étude appliquée WDI](https://frederic-asiani.github.io/projets/08-observatoire-rdc/)
+[Introduction](Introduction.R) · [Types de données](types%20de%20données.R) · [Portfolio](https://frederic-asiani.github.io/index.html) · [Étude appliquée WDI](https://frederic-asiani.github.io/projets/08-observatoire-rdc/) · [Profil GitHub](https://github.com/Frederic-Asiani) · [Travaux sélectionnés](https://frederic-asiani.github.io/index.html#selection)
 
 Ce dépôt pédagogique contient deux scripts introductifs et un cours bilingue. Il accompagne les bases de R, la manipulation des objets et les méthodes statistiques. Les exemples sont à explorer dans R ou RStudio ; les scripts sources sont conservés tels quels.
 
