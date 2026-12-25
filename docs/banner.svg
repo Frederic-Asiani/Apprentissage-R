@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="240" viewBox="0 0 1120 240"><rect width="1120" height="240" rx="18" fill="#101820"/><path d="M0 212H1120V240H0Z" fill="#00b9d9"/><text x="46" y="56" fill="#52d9e9" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">STATISTICAL COMPUTING · LEARNING NOTES</text><text x="46" y="125" fill="#f4f8fa" font-family="Arial,sans-serif" font-weight="700" font-size="50">Apprentissage de R</text><text x="48" y="172" fill="#bbccd1" font-family="Arial,sans-serif" font-size="22">Freddy Asiani | Data Analytics Studio</text><text x="915" y="170" fill="#52d9e9" font-family="Arial,sans-serif" font-size="140" font-weight="bold">R</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="title desc">
+<title id="title">Apprentissage de R | Freddy Asiani</title>
+<desc id="desc">STATISTIQUE APPLIQUÉE · RESSOURCE. R · Bases statistiques · Notes pédagogiques.</desc>
+<rect x="1" y="1" width="1198" height="250" fill="#fafaf8" stroke="#ced8da" stroke-width="2"/>
+<rect width="1200" height="7" fill="#007b91"/>
+<text x="54" y="49" font-family="Arial, sans-serif" font-size="18" letter-spacing="1.8" font-weight="600" fill="#006f85">STATISTIQUE APPLIQUÉE · RESSOURCE</text>
+<text x="51" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="48" fill="#202a30">Apprentissage de R</text>
+<text x="54" y="154" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#006f85">Freddy Asiani · Finance &amp; politiques publiques</text>
+<path d="M54 181H1146" stroke="#cdd6d8" stroke-width="1.5"/>
+<text x="54" y="216" font-family="Arial, sans-serif" font-size="19" fill="#4e5c62">R · Bases statistiques · Notes pédagogiques</text>
+</svg>
