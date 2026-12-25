@@ -1,3 +1,19 @@
+![Apprentissage de R — Freddy Asiani](docs/banner.svg)
+
+# Apprentissage de R | Learning R
+
+**Notions fondamentales de programmation statistique et d'économie appliquée.**
+
+[Introduction](Introduction.R) · [Types de données](types%20de%20données.R) · [Portfolio](https://frederic-asiani.github.io/index.html) · [Étude appliquée WDI](https://frederic-asiani.github.io/projets/08-observatoire-rdc/)
+
+Ce dépôt pédagogique contient deux scripts introductifs et un cours bilingue. Il accompagne les bases de R, la manipulation des objets et les méthodes statistiques. Les exemples sont à explorer dans R ou RStudio ; les scripts sources sont conservés tels quels.
+
+## English
+
+A bilingual introduction to the R language for statistical computing, with two source scripts and a reference overview. See the linked public-data observatory for an applied economic example.
+
+## Notes de cours d'origine / Original course notes
+
 # Apprentissage-R
 # Français 
 Le logiciel R est un environnement de programmation et d'analyse statistique largement utilisé dans le domaine de la science des données, de la statistique et de la recherche. Voici un résumé des points clés d'un cours sur le logiciel R :
@@ -91,3 +107,4 @@ The R software is a programming and statistical analysis environment widely used
     - R enables collaboration by sharing code, packages, and analyses.
 
 In summary, the R software is a powerful tool for statistical analysis and data manipulation, with an active community constantly developing new packages and features. It is a valuable asset for professionals in the fields of data science, statistics, and research.
+
